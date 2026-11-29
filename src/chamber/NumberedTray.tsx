@@ -5,7 +5,7 @@ import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
 import {materialSpec,lightingSpec,fontSpec,VISUAL_DEFAULTS} from './visuals.mjs';
 import {polyhedron,physicalDice} from './polyhedra.mjs';
 export type Die={sides:number;value:number;id?:string};
-export type Appearance={body:string;ink:string;material:string;animation:string;animate:boolean;font?:string;engraving?:string;lighting?:string;tray?:string;trayColor?:string;size?:number;effect?:string};
+export type Appearance={body:string;ink:string;material:string;animation:string;animate:boolean;font?:string;engraving?:string;lighting?:string;tray?:string;trayColor?:string;size?:number;effect?:string;border?:string};
 type Face={normal:T.Vector3;vertices:T.Vector3[];center:T.Vector3;u:T.Vector3;v:T.Vector3;value:number};
 type PhysicalDie={sides:number;value:number;label:string;percentile?:boolean;zeroBased?:boolean;id:string};
 type Pose={p:T.Vector3;q:T.Quaternion};
