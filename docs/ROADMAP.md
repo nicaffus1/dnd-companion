@@ -14,9 +14,3 @@
 
 ## Phase 12 release candidate
 Release branch contains combat and character refinements and interface cleanup. Production promotion requires successful CI. See RELEASE_1.md for limits.
-
-## Dice Chamber fantasy borders
-Opt-in decorative tray and control frames, class and creature options, preview and appearance persistence. CI and device visual verification pending.
-
-### VTT frame refinement
-Replace simple outlines with original scalable SVG ornamentation, dedicated motifs per theme, transparent center and preserved touch targets. CI/device visual review pending.

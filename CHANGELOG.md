@@ -1,8 +1,4 @@
 # Changelog
-## Dice Chamber ornate VTT frames
-Original nine-slice vector frames with sculpted metal gradients, engraved motifs, filigree and faceted gems; all 17 themed options plus Classic. Cross-browser theme switching, persistence and roll checks added.
-## Dice Chamber fantasy borders
-Optional Classic, 13 class and four creature-inspired decorative borders, selected dice accents, settings preview and saved appearance/backup support. No dice engine changes. Verification pending.
 ## 1.0.0
 Release candidate: companion tracking, atomic death saves and optional ammunition consumption, wand dawn recharge, preparation markers, variant encumbrance, advancement dice history, navigation and accessibility cleanup, schema 10.
 ## 0.11.0
